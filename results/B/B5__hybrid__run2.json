@@ -1,0 +1,331 @@
+{
+ "problem": "B5",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-17T13:35:00",
+ "answer": {
+  "status": "multiple",
+  "solution": {
+   "Olena": "coffee",
+   "Petro": "tea",
+   "Maria": "tea"
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Olena": [
+       2,
+       3
+      ],
+      "Petro": {
+       "values": [
+        1,
+        3
+       ]
+      },
+      "Maria": [
+       1,
+       2
+      ],
+      "drink_Olena": [
+       2,
+       3
+      ],
+      "drink_Petro": {
+       "values": [
+        1,
+        3
+       ]
+      },
+      "drink_Maria": [
+       1,
+       2
+      ]
+     },
+     "all_different": [
+      [
+       "drink_Olena",
+       "drink_Petro",
+       "drink_Maria"
+      ]
+     ],
+     "constraints": [
+      "drink_Olena != 1",
+      "drink_Petro != 2",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Olena != 1",
+      "drink_Petro != 2",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3",
+      "drink_Maria != 2 and drink_Maria != 3"
+     ]
+    },
+    "conditions": [
+     {
+      "condition": "Olena did not order tea",
+      "expression": "drink_Olena != 'tea'"
+     },
+     {
+      "condition": "Petro did not order coffee",
+      "expression": "drink_Petro != 'coffee'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Olena did not order tea",
+      "expression": "drink_Olena != 'tea'"
+     },
+     {
+      "condition": "Petro did not order coffee",
+      "expression": "drink_Petro != 'coffee'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria ordered neither coffee nor juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     },
+     {
+      "condition": "Maria did not order coffee or juice",
+      "expression": "drink_Maria != 'coffee' and drink_Maria != 'juice'"
+     }
+    ],
+    "errors": [],
+    "repairs": [
+     "domain of Olena: words ['coffee', 'juice'] -> [2, 3]",
+     "domain of Petro: words ['tea', 'juice'] -> {'values': [1, 3]}",
+     "domain of Maria: words ['tea', 'coffee'] -> [1, 2]",
+     "domain of drink_Olena: words ['coffee', 'juice'] -> [2, 3]",
+     "domain of drink_Petro: words ['tea', 'juice'] -> {'values': [1, 3]}",
+     "domain of drink_Maria: words ['tea', 'coffee'] -> [1, 2]",
+     "drink_Olena != 'tea' -> drink_Olena != 1",
+     "drink_Petro != 'coffee' -> drink_Petro != 2",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Olena != 'tea' -> drink_Olena != 1",
+     "drink_Petro != 'coffee' -> drink_Petro != 2",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3",
+     "drink_Maria != 'coffee' and drink_Maria != 'juice' -> drink_Maria != 2 and drink_Maria != 3"
+    ]
+   }
+  ],
+  "solver": {
+   "status": "multiple",
+   "n_solutions": 2,
+   "objective": null,
+   "first_solution": {
+    "Olena": 2,
+    "Petro": 1,
+    "Maria": 1,
+    "drink_Olena": 2,
+    "drink_Petro": 3,
+    "drink_Maria": 1
+   }
+  },
+  "presentation": "deterministic"
+ },
+ "error": null,
+ "seconds": 16.9,
+ "llm_calls": 1
+}

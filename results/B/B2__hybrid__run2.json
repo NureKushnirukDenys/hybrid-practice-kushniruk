@@ -1,0 +1,211 @@
+{
+ "problem": "B2",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-17T13:33:48",
+ "answer": {
+  "status": "multiple",
+  "solution": {
+   "N": 1,
+   "O": 6,
+   "D": 5,
+   "E": 8,
+   "G": 3,
+   "R": 2,
+   "A": 9,
+   "P": 7,
+   "H": 4
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "N": [
+       0,
+       9
+      ],
+      "O": [
+       0,
+       9
+      ],
+      "D": [
+       0,
+       9
+      ],
+      "E": [
+       0,
+       9
+      ],
+      "G": [
+       0,
+       9
+      ],
+      "R": [
+       0,
+       9
+      ],
+      "A": [
+       0,
+       9
+      ],
+      "P": [
+       0,
+       9
+      ],
+      "H": [
+       0,
+       9
+      ]
+     },
+     "all_different": [
+      [
+       "N",
+       "O",
+       "D",
+       "E",
+       "G",
+       "R",
+       "A",
+       "P",
+       "H"
+      ]
+     ],
+     "constraints": [
+      "N * 1000 + O * 100 + D * 10 + E == (N * 1000 + O * 100 + D * 10 + E) % 2 == 0",
+      "O > N",
+      "A >= (N) and A >= (O) and A >= (D) and A >= (E) and A >= (G) and A >= (R) and A >= (P) and A >= (H)",
+      "([N, O, D, E, G, R, A, P, H] == 0) == 0"
+     ]
+    },
+    "conditions": [
+     {
+      "condition": "NODE is an even number",
+      "expression": "N * 1000 + O * 100 + D * 10 + E == (N * 1000 + O * 100 + D * 10 + E) % 2 == 0"
+     },
+     {
+      "condition": "O is greater than N",
+      "expression": "O > N"
+     },
+     {
+      "condition": "A stands for the largest digit that appears in the puzzle",
+      "expression": "A == max([N, O, D, E, G, R, P, H])"
+     },
+     {
+      "condition": "The digit 0 does not appear anywhere",
+      "expression": "sum([N, O, D, E, G, R, A, P, H] == 0) == 0"
+     }
+    ],
+    "errors": [
+     "Constraint \"([N, O, D, E, G, R, A, P, H] == 0) == 0\": unsupported syntax: List."
+    ],
+    "repairs": [
+     "A == max([N, O, D, E, G, R, P, H]) -> A >= (N) and A >= (O) and A >= (D) and A >= (E) and A >= (G) and A >= (R) and A >= (P) and A >= (H)",
+     "sum([N, O, D, E, G, R, A, P, H] == 0) == 0 -> ([N, O, D, E, G, R, A, P, H] == 0) == 0",
+     "dropped objective {'maximize': 'A'}: the puzzle does not ask for a best/smallest/largest solution"
+    ]
+   },
+   {
+    "ir": {
+     "variables": {
+      "N": [
+       1,
+       9
+      ],
+      "O": [
+       1,
+       9
+      ],
+      "D": [
+       1,
+       9
+      ],
+      "E": [
+       1,
+       9
+      ],
+      "G": [
+       1,
+       9
+      ],
+      "R": [
+       1,
+       9
+      ],
+      "A": [
+       1,
+       9
+      ],
+      "P": [
+       1,
+       9
+      ],
+      "H": [
+       1,
+       9
+      ]
+     },
+     "all_different": [
+      [
+       "N",
+       "O",
+       "D",
+       "E",
+       "G",
+       "R",
+       "A",
+       "P",
+       "H"
+      ]
+     ],
+     "constraints": [
+      "N * 1000 + O * 100 + D * 10 + E == (N * 1000 + O * 100 + D * 10 + E) // 2 * 2",
+      "O > N",
+      "A >= (N) and A >= (O) and A >= (D) and A >= (E) and A >= (G) and A >= (R) and A >= (P) and A >= (H)"
+     ]
+    },
+    "conditions": [
+     {
+      "condition": "NODE is an even number",
+      "expression": "N * 1000 + O * 100 + D * 10 + E == (N * 1000 + O * 100 + D * 10 + E) // 2 * 2"
+     },
+     {
+      "condition": "O is greater than N",
+      "expression": "O > N"
+     },
+     {
+      "condition": "A stands for the largest digit that appears in the puzzle",
+      "expression": "A == max([N, O, D, E, G, R, P, H])"
+     }
+    ],
+    "errors": [],
+    "repairs": [
+     "A == max([N, O, D, E, G, R, P, H]) -> A >= (N) and A >= (O) and A >= (D) and A >= (E) and A >= (G) and A >= (R) and A >= (P) and A >= (H)"
+    ]
+   }
+  ],
+  "solver": {
+   "status": "multiple",
+   "n_solutions": 2,
+   "objective": null,
+   "first_solution": {
+    "N": 1,
+    "O": 6,
+    "D": 5,
+    "E": 8,
+    "G": 3,
+    "R": 2,
+    "A": 9,
+    "P": 7,
+    "H": 4
+   }
+  },
+  "presentation": "deterministic"
+ },
+ "error": null,
+ "seconds": 8.3,
+ "llm_calls": 2
+}

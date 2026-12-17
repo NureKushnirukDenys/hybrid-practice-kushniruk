@@ -1,0 +1,95 @@
+{
+ "problem": "B4",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-17T13:34:30",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Ivan": 17,
+   "Kateryna": 14,
+   "Taras": 7,
+   "Sofiia": 5
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Ivan": [
+       1,
+       30
+      ],
+      "Kateryna": [
+       1,
+       30
+      ],
+      "Taras": [
+       1,
+       30
+      ],
+      "Sofiia": [
+       1,
+       30
+      ]
+     },
+     "all_different": [
+      [
+       "Ivan",
+       "Kateryna",
+       "Taras",
+       "Sofiia"
+      ]
+     ],
+     "constraints": [
+      "Kateryna == 2 * Taras",
+      "Ivan == Kateryna + 3",
+      "Sofiia <= (Ivan) and Sofiia <= (Kateryna) and Sofiia <= (Taras)",
+      "Ivan + Kateryna + Taras + Sofiia == 43"
+     ]
+    },
+    "conditions": [
+     {
+      "condition": "Kateryna is twice as old as Taras",
+      "expression": "Kateryna == 2 * Taras"
+     },
+     {
+      "condition": "Ivan is 3 years older than Kateryna",
+      "expression": "Ivan == Kateryna + 3"
+     },
+     {
+      "condition": "Sofiia is the youngest",
+      "expression": "Sofiia == min(Ivan, Kateryna, Taras, Sofiia)"
+     },
+     {
+      "condition": "their ages add up to 43",
+      "expression": "Ivan + Kateryna + Taras + Sofiia == 43"
+     }
+    ],
+    "errors": [],
+    "repairs": [
+     "Sofiia == min(Ivan, Kateryna, Taras, Sofiia) -> Sofiia <= (Ivan) and Sofiia <= (Kateryna) and Sofiia <= (Taras)",
+     "dropped objective {'minimize': 'Sofiia'}: the puzzle does not ask for a best/smallest/largest solution"
+    ]
+   }
+  ],
+  "solver": {
+   "status": "unique",
+   "n_solutions": 1,
+   "objective": null,
+   "first_solution": {
+    "Ivan": 17,
+    "Kateryna": 14,
+    "Taras": 7,
+    "Sofiia": 5
+   }
+  },
+  "presentation": "deterministic"
+ },
+ "error": null,
+ "seconds": 3.5,
+ "llm_calls": 1
+}

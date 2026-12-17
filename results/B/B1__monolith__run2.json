@@ -1,0 +1,24 @@
+{
+ "problem": "B1",
+ "pipeline": "monolith",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-17T13:33:16",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Artem": 3,
+   "Bohdana": 4,
+   "Viktor": 1,
+   "Halyna": 2,
+   "Dmytro": 5
+  },
+  "objective": null
+ },
+ "trace": {
+  "reasoning": "Given the conditions, let's analyze the possible positions for each person in the queue. We start by noting that Dmytro is either at the very front or at the very back. Let's consider the two cases for Dmytro's position and see if we can satisfy all conditions. We also know that Bohdana is not at the front and that Artem is directly behind Bohdana. Halyna is not at the back and Viktor is in front of Halyna. Let's check the possible positions for Dmytro and Bohdana first. If Dmytro is at position 1, then Bohdana must be at position 2 (since Bohdana is not at the front and Artem is directly behind Bohdana). This means Artem is at position 3. Now, Halyna cannot be at position 5 (back) and must be in position 4. This leaves Viktor at position 2, but this contradicts the condition that Viktor is in front of Halyna. So, Dmytro cannot be at position 1. Now, let's consider Dmytro at position 5. Bohdana must be at position 4 (since Bohdana is not at the front and Artem is directly behind Bohdana). This means Artem is at position 3. Now, Halyna cannot be at position 4 (back) and must be at position 2. This leaves Viktor at position 1, which satisfies the condition that Viktor is in front of Halyna. This configuration satisfies all conditions. Therefore, the solution is unique. The solution is: {Artem: 3, Bohdana: 4, Viktor: 1, Halyna: 2, Dmytro: 5}."
+ },
+ "error": null,
+ "seconds": 5.0,
+ "llm_calls": 1
+}

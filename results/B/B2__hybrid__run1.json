@@ -1,0 +1,184 @@
+{
+ "problem": "B2",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-17T13:33:39",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "N": [
+       0,
+       9
+      ],
+      "O": [
+       0,
+       9
+      ],
+      "D": [
+       0,
+       9
+      ],
+      "E": [
+       0,
+       9
+      ],
+      "G": [
+       0,
+       9
+      ],
+      "R": [
+       0,
+       9
+      ],
+      "A": [
+       0,
+       9
+      ],
+      "P": [
+       0,
+       9
+      ],
+      "H": [
+       0,
+       9
+      ]
+     },
+     "all_different": [
+      [
+       "N",
+       "O",
+       "D",
+       "E",
+       "G",
+       "R",
+       "A",
+       "P",
+       "H"
+      ]
+     ],
+     "constraints": [
+      "N + 10*D + 100*O + 1000*E == 0 or N + 10*D + 100*O + 1000*E == 2 or N + 10*D + 100*O + 1000*E == 4 or N + 10*D + 100*O + 1000*E == 6 or N + 10*D + 100*O + 1000*E == 8",
+      "O > N",
+      "A >= (N) and A >= (O) and A >= (D) and A >= (E) and A >= (G) and A >= (R) and A >= (P) and A >= (H)"
+     ]
+    },
+    "conditions": [
+     {
+      "condition": "NODE is an even number",
+      "expression": "N + 10*D + 100*O + 1000*E == 0 or N + 10*D + 100*O + 1000*E == 2 or N + 10*D + 100*O + 1000*E == 4 or N + 10*D + 100*O + 1000*E == 6 or N + 10*D + 100*O + 1000*E == 8"
+     },
+     {
+      "condition": "O is greater than N",
+      "expression": "O > N"
+     },
+     {
+      "condition": "A is the largest digit that appears in the puzzle",
+      "expression": "A == max(N, O, D, E, G, R, P, H)"
+     }
+    ],
+    "errors": [],
+    "repairs": [
+     "A == max(N, O, D, E, G, R, P, H) -> A >= (N) and A >= (O) and A >= (D) and A >= (E) and A >= (G) and A >= (R) and A >= (P) and A >= (H)",
+     "dropped objective {'maximize': 'A'}: the puzzle does not ask for a best/smallest/largest solution"
+    ]
+   },
+   {
+    "ir": {
+     "variables": {
+      "N": [
+       0,
+       9
+      ],
+      "O": [
+       0,
+       9
+      ],
+      "D": [
+       0,
+       9
+      ],
+      "E": [
+       0,
+       9
+      ],
+      "G": [
+       0,
+       9
+      ],
+      "R": [
+       0,
+       9
+      ],
+      "A": [
+       0,
+       9
+      ],
+      "P": [
+       0,
+       9
+      ],
+      "H": [
+       0,
+       9
+      ]
+     },
+     "all_different": [
+      [
+       "N",
+       "O",
+       "D",
+       "E",
+       "G",
+       "R",
+       "A",
+       "P",
+       "H"
+      ]
+     ],
+     "constraints": [
+      "N + 2*O + 20*D + 200 == 0 or N + 2*O + 20*D + 200 == 2 or N + 2*O + 20*D + 200 == 4 or N + 2*O + 20*D + 200 == 6 or N + 2*O + 20*D + 200 == 8",
+      "O > N",
+      "(A >= (N) and A >= (O) and A >= (D) and A >= (E) and A >= (G) and A >= (R) and A >= (P) and A >= (H)) and (A != 0)"
+     ]
+    },
+    "conditions": [
+     {
+      "condition": "NODE is an even number",
+      "expression": "N + 2*O + 20*D + 200 == 0 or N + 2*O + 20*D + 200 == 2 or N + 2*O + 20*D + 200 == 4 or N + 2*O + 20*D + 200 == 6 or N + 2*O + 20*D + 200 == 8"
+     },
+     {
+      "condition": "O is greater than N",
+      "expression": "O > N"
+     },
+     {
+      "condition": "A stands for the largest digit that appears in the puzzle",
+      "expression": "A == max(N, O, D, E, G, R, P, H) and A != 0"
+     }
+    ],
+    "errors": [],
+    "repairs": [
+     "A == max(N, O, D, E, G, R, P, H) and A != 0 -> (A >= (N) and A >= (O) and A >= (D) and A >= (E) and A >= (G) and A >= (R) and A >= (P) and A >= (H)) and (A != 0)"
+    ],
+    "reason": "the first IR had no solution: N + 10*D + 100*O + 1000*E == 0 or N + 10*D + 100*O + 1000*E == 2 or N + 10*D + 100*O + 1000*E == 4 or N + 10*D + 100*O + 1000*E == 6 or N + 10*D + 100*O + 1000*E == 8"
+   }
+  ],
+  "solver": {
+   "status": "none",
+   "n_solutions": 0,
+   "objective": null,
+   "first_solution": null
+  },
+  "presentation": "deterministic"
+ },
+ "error": null,
+ "seconds": 9.4,
+ "llm_calls": 2
+}

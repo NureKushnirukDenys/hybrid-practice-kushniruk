@@ -1,0 +1,213 @@
+{
+ "problem": "B3",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-17T13:34:14",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Planning": [
+       1,
+       2
+      ],
+      "Design_review": [
+       1,
+       2
+      ],
+      "Budget": {
+       "values": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      "Hiring": {
+       "values": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      "Security_review": {
+       "values": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      "Retro": {
+       "values": [
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     },
+     "all_different": [
+      [
+       "Planning",
+       "Design_review"
+      ]
+     ],
+     "constraints": [
+      "Retro == 4",
+      "Planning < Design_review",
+      "Budget % 2 == 1",
+      "Security_review == Budget + 2",
+      "Hiring != 1",
+      "(Planning == Budget) != 1"
+     ]
+    },
+    "conditions": [
+     {
+      "condition": "Retro is the last meeting of the week",
+      "expression": "Retro == 4"
+     },
+     {
+      "condition": "Planning and Design review are on the same day, with Planning first",
+      "expression": "Planning < Design review"
+     },
+     {
+      "condition": "Budget is held in a morning slot",
+      "expression": "Budget % 2 == 1"
+     },
+     {
+      "condition": "Security review is held on the day after Budget",
+      "expression": "Security review == Budget + 2"
+     },
+     {
+      "condition": "Hiring is not on Monday",
+      "expression": "Hiring != 1"
+     },
+     {
+      "condition": "Budget is not on the same day as Planning",
+      "expression": "(Planning == Budget) != 1"
+     }
+    ],
+    "errors": [],
+    "repairs": [
+     "Planning < Design review -> Planning < Design_review",
+     "Security review == Budget + 2 -> Security_review == Budget + 2",
+     "variable 'Design review' renamed to Design_review",
+     "variable 'Security review' renamed to Security_review",
+     "domain of Budget: [1, 2, 3, 4] -> values list",
+     "domain of Hiring: [1, 2, 3, 4] -> values list",
+     "domain of Security_review: [1, 2, 3, 4] -> values list",
+     "domain of Retro: [1, 2, 3, 4] -> values list",
+     "dropped all_different ['Budget']: a group of one says nothing",
+     "dropped all_different ['Hiring']: a group of one says nothing",
+     "dropped all_different ['Security_review']: a group of one says nothing",
+     "dropped all_different ['Retro']: a group of one says nothing"
+    ]
+   },
+   {
+    "ir": {
+     "variables": {
+      "Planning": [
+       1,
+       2
+      ],
+      "Design_review": [
+       1,
+       2
+      ],
+      "Budget": [
+       1,
+       2
+      ],
+      "Hiring": {
+       "values": [
+        1,
+        2,
+        3
+       ]
+      },
+      "Security_review": [
+       1,
+       2
+      ],
+      "Retro": {
+       "values": [
+        1,
+        2,
+        3
+       ]
+      }
+     },
+     "all_different": [
+      [
+       "Planning",
+       "Design_review"
+      ]
+     ],
+     "constraints": [
+      "Retro == 3",
+      "Planning == Design_review and Planning < Design_review",
+      "Budget % 2 == 1",
+      "Security_review == Budget + 2",
+      "Hiring != 1",
+      "(Planning == Budget) != 1"
+     ]
+    },
+    "conditions": [
+     {
+      "condition": "Retro is the last meeting of the week",
+      "expression": "Retro == 3"
+     },
+     {
+      "condition": "Planning and Design_review are on the same day, with Planning first",
+      "expression": "Planning == Design_review and Planning < Design_review"
+     },
+     {
+      "condition": "Budget is held in a morning slot",
+      "expression": "Budget % 2 == 1"
+     },
+     {
+      "condition": "Security_review is held on the day after Budget",
+      "expression": "Security_review == Budget + 2"
+     },
+     {
+      "condition": "Hiring is not on Monday",
+      "expression": "Hiring != 1"
+     },
+     {
+      "condition": "Budget is not on the same day as Planning",
+      "expression": "(Planning == Budget) != 1"
+     }
+    ],
+    "errors": [],
+    "repairs": [
+     "domain of Hiring: [1, 2, 3] -> values list",
+     "domain of Retro: [1, 2, 3] -> values list",
+     "dropped all_different ['Budget']: a group of one says nothing",
+     "dropped all_different ['Hiring']: a group of one says nothing",
+     "dropped all_different ['Security_review']: a group of one says nothing",
+     "dropped all_different ['Retro']: a group of one says nothing"
+    ],
+    "reason": "the first IR had no solution: Planning < Design_review; (Planning == Budget) != 1; Budget % 2 == 1; Security_review == Budget + 2"
+   }
+  ],
+  "solver": {
+   "status": "none",
+   "n_solutions": 0,
+   "objective": null,
+   "first_solution": null
+  },
+  "presentation": "deterministic"
+ },
+ "error": null,
+ "seconds": 7.5,
+ "llm_calls": 2
+}

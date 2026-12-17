@@ -1,0 +1,103 @@
+{
+ "problem": "B1",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-17T13:33:21",
+ "answer": {
+  "status": "multiple",
+  "solution": {
+   "Artem": 4,
+   "Bohdana": 3,
+   "Viktor": 1,
+   "Halyna": 2,
+   "Dmytro": 5
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Artem": [
+       1,
+       5
+      ],
+      "Bohdana": [
+       1,
+       5
+      ],
+      "Viktor": [
+       1,
+       5
+      ],
+      "Halyna": [
+       1,
+       5
+      ],
+      "Dmytro": [
+       1,
+       5
+      ]
+     },
+     "all_different": [
+      [
+       "Artem",
+       "Bohdana",
+       "Viktor",
+       "Halyna",
+       "Dmytro"
+      ]
+     ],
+     "constraints": [
+      "Viktor < Halyna",
+      "Artem == Bohdana + 1",
+      "(Dmytro == 1) or (Dmytro == 5)",
+      "Halyna != 5",
+      "Bohdana != 1"
+     ]
+    },
+    "conditions": [
+     {
+      "condition": "Viktor is in front of Halyna",
+      "expression": "Viktor < Halyna"
+     },
+     {
+      "condition": "Artem is behind Bohdana",
+      "expression": "Artem == Bohdana + 1"
+     },
+     {
+      "condition": "Dmytro is at the front or at the back",
+      "expression": "(Dmytro == 1) or (Dmytro == 5)"
+     },
+     {
+      "condition": "Halyna is not at the back",
+      "expression": "Halyna != 5"
+     },
+     {
+      "condition": "Bohdana is not at the front",
+      "expression": "Bohdana != 1"
+     }
+    ],
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "multiple",
+   "n_solutions": 2,
+   "objective": null,
+   "first_solution": {
+    "Artem": 4,
+    "Bohdana": 3,
+    "Viktor": 1,
+    "Halyna": 2,
+    "Dmytro": 5
+   }
+  },
+  "presentation": "deterministic"
+ },
+ "error": null,
+ "seconds": 9.8,
+ "llm_calls": 1
+}

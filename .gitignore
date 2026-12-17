@@ -1,7 +1,11 @@
 # Python
 .venv/
+venv/
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
 
 # Answer key - handed out at the evaluation stage, never committed
 answers.json
@@ -10,7 +14,21 @@ answers.json
 .env
 *.key
 
+# Results: commit only the final set B (tag practical-runs).
+# Test runs on other sets (A, C, D, E, ...) stay local.
+results/*
+!results/.gitkeep
+!results/B/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*~
+
 # Editors / OS
 .vscode/
 .idea/
 .DS_Store
+Thumbs.db
+desktop.ini
